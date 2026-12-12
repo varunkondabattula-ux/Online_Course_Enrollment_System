@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Course Enrollment Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Online Course Enrollment Management System</h1>
+    <p>View courses, filter students by department, and track enrollments.</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <label for="departmentSelect">Select Department:</label>
+      <select id="departmentSelect">
+        <option value="All">All Departments</option>
+        <option value="CSE">CSE</option>
+        <option value="IT">IT</option>
+        <option value="ECE">ECE</option>
+      </select>
+    </section>
+
+    <section class="summary">
+      <div class="stat-card">
+        <h3>Displayed Students</h3>
+        <p id="studentCount">0</p>
+      </div>
+      <div class="stat-card">
+        <h3>Total Enrolled</h3>
+        <p id="enrolledCount">0</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Student Enrollment Records</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Student Name</th>
+              <th>Roll Number</th>
+              <th>Course</th>
+              <th>Department</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="recordsTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="results">
+      <h2>Dynamic Enrollment Details</h2>
+      <p><strong>Selected Department:</strong> <span id="selectedDepartment">All</span></p>
+      <p><strong>Students:</strong> <span id="studentNames">-</span></p>
+      <label for="courseSelect">Choose Course:</label>
+      <select id="courseSelect">
+        <option value="JavaScript">JavaScript</option>
+        <option value="React JS">React JS</option>
+        <option value="Python">Python</option>
+        <option value="Java">Java</option>
+      </select>
+      <p><strong>Students in selected course:</strong> <span id="courseStudents">-</span></p>
+      <p><strong>Total Enrolled in selected course:</strong> <span id="courseTotal">0</span></p>
+    </section>
+  </main>
+
+  <footer>Online Course Enrollment Management System</footer>
+  <script src="script.js"></script>
+</body>
+</html>
